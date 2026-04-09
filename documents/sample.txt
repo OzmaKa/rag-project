@@ -1,0 +1,25 @@
+TechCorp Refund Policy
+
+Customers may request a full refund within 30 days of purchase. 
+To initiate a refund, contact support@techcorp.com with your order number.
+
+Refunds are processed within 5-7 business days back to the original payment method.
+Shipping costs are non-refundable unless the return is due to our error.
+
+TechCorp Shipping Policy
+
+Standard shipping takes 3-5 business days and costs $4.99.
+Express shipping takes 1-2 business days and costs $12.99.
+Free shipping is available on all orders over $50.
+
+TechCorp Support Hours
+
+Our support team is available Monday through Friday, 9am to 6pm EST.
+Weekend support is available for Premium plan customers only.
+You can reach us via email, live chat, or phone at 1-800-TECHCORP.
+
+TechCorp Privacy Policy
+
+We never sell your personal data to third parties.
+All data is encrypted at rest and in transit using AES-256 encryption.
+You can request deletion of your account and all associated data at any time.
